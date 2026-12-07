@@ -1,7 +1,5 @@
 # Домашние растения: воспроизводимое SFT на T4
 
-**Built with Qwen.** Учебный исследовательский проект; условия использования модели — в [лицензии базы](artifacts/adapter/BASE_MODEL_LICENSE.txt).
-
 Проект по заданию из `ЗАДАНИЕ`: baseline, автоматическая проверка, отдельная модель-судья, данные SFT, LoRA, сравнение до/после и отчёт.
 
 [Открыть ноутбук в Google Colab](https://colab.research.google.com/github/wVks/houseplants/blob/main/notebooks/colab_pipeline.ipynb)
