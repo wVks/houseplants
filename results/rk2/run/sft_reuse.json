@@ -1,0 +1,26 @@
+{
+  "reused": true,
+  "n": 36,
+  "source_run": "0e734bee13c1f7da6793821cf6f49cb44b2e70a9adc08743eaafd0f0e174b3f2",
+  "source_sha256": "e3b22143954fa48b26461d7a2b50d645240269935b3ca9fa07cf8836516f4ed6",
+  "sft_sha256": "cf59e34d24fba2b10dc971fcfdf4f809def7effb042b087615c4882353ed2924",
+  "all_prompts_and_decoding_checked": true,
+  "source_environment": {
+    "time_utc": "2026-11-05T12:00:58.361629+00:00",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.8.0",
+      "transformers": "4.56.2",
+      "peft": "0.17.1",
+      "datasets": "4.1.1",
+      "bitsandbytes": "0.47.0",
+      "accelerate": "1.10.1"
+    },
+    "gpu": "Tesla T4",
+    "gpu_total_memory_gib": 14.56317138671875
+  },
+  "original_source_seconds": 1016.4686556470015,
+  "independent_new_sft_generation_performed": false,
+  "comparison_note": "Cached RK1 SFT vs new DPO; same model revision, adapter, prompts and greedy limit. DPO batch size recorded separately; floating-point batch/run variation remains a limitation."
+}

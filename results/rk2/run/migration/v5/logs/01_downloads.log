@@ -1,0 +1,10 @@
+
+2026-12-07T20:15:08.868919+00:00 ['/usr/bin/python3', '-m', 'rk2.pipeline', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/e93964e706e4', '--prefetch']
+Подготовка модели: Qwen/Qwen2.5-3B-Instruct aa8e72537993ba99e69dfaafa59ed015b17504d1
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 5142.18it/s]
+Подготовка модели: Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]
+Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 3464.54it/s]

@@ -1,0 +1,86 @@
+
+2026-12-07T14:29:50.330779+00:00 ['/usr/bin/python3', '-m', 'rk2.judge', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/370352876e1a', '--mode', 'preferences']
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796653800.844668   34954 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:17<00:53, 17.76s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:35<00:35, 17.55s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:52<00:17, 17.51s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:08<00:00, 16.75s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:08<00:00, 17.05s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+judge/preferences: 1/214 valid=False
+judge/preferences: 2/214 valid=True
+judge/preferences: 3/214 valid=True
+judge/preferences: 4/214 valid=True
+judge/preferences: 5/214 valid=True
+judge/preferences: 6/214 valid=True
+judge/preferences: 7/214 valid=False
+judge/preferences: 8/214 valid=True
+judge/preferences: 9/214 valid=True
+judge/preferences: 10/214 valid=True
+judge/preferences: 11/214 valid=False
+judge/preferences: 12/214 valid=True
+judge/preferences: 13/214 valid=True
+judge/preferences: 14/214 valid=False
+judge/preferences: 15/214 valid=False
+judge/preferences: 16/214 valid=True
+judge/preferences: 17/214 valid=False
+judge/preferences: 18/214 valid=True
+judge/preferences: 19/214 valid=False
+judge/preferences: 20/214 valid=True
+judge/preferences: 21/214 valid=False
+judge/preferences: 22/214 valid=True
+judge/preferences: 23/214 valid=False
+judge/preferences: 24/214 valid=False
+judge/preferences: 25/214 valid=True
+judge/preferences: 26/214 valid=False
+judge/preferences: 27/214 valid=False
+judge/preferences: 28/214 valid=False
+judge/preferences: 29/214 valid=True
+judge/preferences: 30/214 valid=False
+judge/preferences: 31/214 valid=True
+judge/preferences: 32/214 valid=False
+judge/preferences: 33/214 valid=False
+judge/preferences: 34/214 valid=False
+judge/preferences: 35/214 valid=True
+judge/preferences: 36/214 valid=False
+
+2026-12-07T15:09:17.467070+00:00 ['/usr/bin/python3', '-m', 'rk2.judge', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/370352876e1a', '--mode', 'preferences']
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796656166.035312   44736 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:18<00:54, 18.08s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:35<00:35, 17.80s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:53<00:18, 18.01s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:09<00:00, 17.11s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:09<00:00, 17.42s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+judge/preferences: 1/178 valid=False
+judge/preferences: 2/178 valid=False
+judge/preferences: 3/178 valid=False
+judge/preferences: 4/178 valid=True
+judge/preferences: 5/178 valid=True
+judge/preferences: 6/178 valid=True
+judge/preferences: 7/178 valid=False
+judge/preferences: 8/178 valid=True
+judge/preferences: 9/178 valid=False
+judge/preferences: 10/178 valid=False
+judge/preferences: 11/178 valid=False
+judge/preferences: 12/178 valid=False
+
+2026-12-07T15:22:19.033282+00:00 ['/usr/bin/python3', '-m', 'rk2.judge', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/370352876e1a', '--mode', 'preferences']
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796656946.408495   48006 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:17<00:53, 17.73s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:35<00:35, 17.81s/it]

@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "expected_calls": 12,
+  "valid_calls": 12,
+  "valid_fraction": 1.0,
+  "decisive_pairs": 0,
+  "outcomes": {
+    "tie": 5,
+    "order_disagreement": 1
+  },
+  "minimum_valid_fraction": 0.8,
+  "minimum_decisive_pairs": 2
+}

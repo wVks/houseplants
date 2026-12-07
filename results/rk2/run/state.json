@@ -1,0 +1,46 @@
+{
+  "fingerprint": "0938a6edffe1179be417c7cfabaf4f3f91e9892d50c0669bf898c84d51a45325",
+  "created_at": "2026-12-07T20:42:12.134229+00:00",
+  "completed": [
+    "01_downloads",
+    "02_sft_candidates",
+    "03_review_audit",
+    "04_preferences",
+    "05_smoke_dpo",
+    "06_smoke_reload",
+    "07_beta010_lr5e6",
+    "08_beta020_lr1e5",
+    "09_validation_selection",
+    "10_final_reload",
+    "11_sft_test",
+    "12_dpo_test",
+    "13_pairwise_test_judge",
+    "14_evaluation",
+    "15_report"
+  ],
+  "reused_stages": {
+    "02_sft_candidates": {
+      "source_fingerprint": "370352876e1a4326e45140429d3310021b008b484fe5e242c133f08b640c61fa",
+      "sha256": "60d46577ecb419be63914d45dcb8863811e4f52972935ce55b0b6466d1f105e0"
+    }
+  },
+  "note": "Downloads are checked again each session; 216 original SFT candidates reused with exact byte hash.",
+  "durations_seconds": {
+    "01_downloads": 0.9555346329998429,
+    "03_review_audit": 0.20736559899978602,
+    "04_preferences": 0.3419333199999528,
+    "05_smoke_dpo": 60.519507336999595,
+    "06_smoke_reload": 45.07205726199936,
+    "07_beta010_lr5e6": 306.23045316000025,
+    "08_beta020_lr1e5": 309.96024962499996,
+    "09_validation_selection": 1.8612740220005435,
+    "10_final_reload": 44.540884707999794,
+    "11_sft_test": 4.616533047999837,
+    "12_dpo_test": 665.4617779950004,
+    "13_pairwise_test_judge": 856.7853926580001,
+    "14_evaluation": 0.3235324669994952,
+    "15_report": 2.3557712240008186
+  },
+  "status": "computed",
+  "finished_at": "2026-12-07T21:20:39.294103+00:00"
+}

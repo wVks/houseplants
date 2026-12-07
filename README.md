@@ -2,6 +2,8 @@
 
 Проект по заданию из `ЗАДАНИЕ`: baseline, автоматическая проверка, отдельная модель-судья, данные SFT, LoRA, сравнение до/после и отчёт.
 
+**Рубежный контроль 2 — DPO.** [Отчёт PDF](results/rk2/report.pdf) и [код, датасет, веса и инструкция по воспроизведению](RK2_SUBMISSION.md).
+
 [Открыть ноутбук в Google Colab](https://colab.research.google.com/github/wVks/houseplants/blob/main/notebooks/colab_pipeline.ipynb)
 
 ## Ссылки для проверки

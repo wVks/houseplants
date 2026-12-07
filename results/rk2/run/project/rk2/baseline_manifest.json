@@ -1,0 +1,16 @@
+{
+  "source_run": "0e734bee13c1f7da6793821cf6f49cb44b2e70a9adc08743eaafd0f0e174b3f2",
+  "sft_sha256": "cf59e34d24fba2b10dc971fcfdf4f809def7effb042b087615c4882353ed2924",
+  "files": {
+    "results/experiment/sft_test.jsonl": "e3b22143954fa48b26461d7a2b50d645240269935b3ca9fa07cf8836516f4ed6",
+    "results/experiment/training.json": "b469396d8c29146f24545249315e6b996b3b26e0520c83f974f28583ebc88902",
+    "results/experiment/environment.json": "ba9e7220edb09a257a306d1c9d19480bc9dc4cd77cca9ca8544ad040a5e1aa66",
+    "results/experiment/state.json": "5b2766069ce5da3bfb6e4ff041a81418570ae5112781a53884da80d6954685fc"
+  },
+  "selection": "all original 36 test questions; no cherry picking",
+  "source_variant": "sft",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 384
+  }
+}

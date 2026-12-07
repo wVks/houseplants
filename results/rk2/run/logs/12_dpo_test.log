@@ -1,0 +1,45 @@
+
+2026-12-07T20:55:14.307275+00:00 ['/usr/bin/python3', '-m', 'rk2.generate', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/0938a6edffe1', '--mode', 'dpo']
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:13<00:13, 13.44s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:23<00:00, 11.72s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:23<00:00, 11.98s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+dpo: 1/36 monstera_dry_v0 (batch=2)
+dpo: 2/36 monstera_pests_v0 (batch=2)
+dpo: 3/36 monstera_specific_v0 (batch=2)
+dpo: 4/36 snake_repot_v0 (batch=2)
+dpo: 5/36 snake_winter_v0 (batch=2)
+dpo: 6/36 snake_uncertain_v0 (batch=2)
+dpo: 7/36 pothos_feed_v0 (batch=2)
+dpo: 8/36 pothos_propagate_v0 (batch=2)
+dpo: 9/36 pothos_drainage_v0 (batch=2)
+dpo: 10/36 peace_watering_v0 (batch=2)
+dpo: 11/36 peace_pests_v0 (batch=2)
+dpo: 12/36 peace_specific_v0 (batch=2)
+dpo: 13/36 zz_light_v0 (batch=2)
+dpo: 14/36 zz_winter_v0 (batch=2)
+dpo: 15/36 zz_uncertain_v0 (batch=2)
+dpo: 16/36 ficus_wet_v0 (batch=2)
+dpo: 17/36 ficus_propagate_v0 (batch=2)
+dpo: 18/36 ficus_drainage_v0 (batch=2)
+dpo: 19/36 spider_watering_v0 (batch=2)
+dpo: 20/36 spider_dry_v0 (batch=2)
+dpo: 21/36 spider_specific_v0 (batch=2)
+dpo: 22/36 orchid_light_v0 (batch=2)
+dpo: 23/36 orchid_repot_v0 (batch=2)
+dpo: 24/36 orchid_uncertain_v0 (batch=2)
+dpo: 25/36 jade_wet_v0 (batch=2)
+dpo: 26/36 jade_feed_v0 (batch=2)
+dpo: 27/36 jade_drainage_v0 (batch=2)
+dpo: 28/36 aloe_watering_v0 (batch=2)
+dpo: 29/36 aloe_dry_v0 (batch=2)
+dpo: 30/36 aloe_pests_v0 (batch=2)
+dpo: 31/36 calathea_light_v0 (batch=2)
+dpo: 32/36 calathea_repot_v0 (batch=2)
+dpo: 33/36 calathea_winter_v0 (batch=2)
+dpo: 34/36 holiday_wet_v0 (batch=2)
+dpo: 35/36 holiday_feed_v0 (batch=2)
+dpo: 36/36 holiday_propagate_v0 (batch=2)

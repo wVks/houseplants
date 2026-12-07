@@ -1,0 +1,13 @@
+{
+  "source_run": "/content/drive/MyDrive/houseplants_rk2_runs/370352876e1a",
+  "source_fingerprint": "370352876e1a4326e45140429d3310021b008b484fe5e242c133f08b640c61fa",
+  "source_candidates_sha256": "60d46577ecb419be63914d45dcb8863811e4f52972935ce55b0b6466d1f105e0",
+  "destination_fingerprint": "0938a6edffe1179be417c7cfabaf4f3f91e9892d50c0669bf898c84d51a45325",
+  "migrated_at": "2026-12-07T20:42:12.126306+00:00",
+  "reused": [
+    "candidates.jsonl"
+  ],
+  "old_judgments_used_for_training": false,
+  "reason": "v1/v2 judge format failures, v3 uninformative pilot, v4 FP16 callback, v5 trained smoke successfully but failed exporting a datasets.Column. v6 converts columns to native float lists, finalizes existing trained adapters without optimizer steps and writes completion marker last. Same 34+5 preferences and two complete trials.",
+  "original_candidate_generation_seconds": 7178.340759768
+}

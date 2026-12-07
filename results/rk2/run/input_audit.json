@@ -1,0 +1,8 @@
+{
+  "sft_sha256": "cf59e34d24fba2b10dc971fcfdf4f809def7effb042b087615c4882353ed2924",
+  "situations": {
+    "train": 96,
+    "validation": 12,
+    "test": 36
+  }
+}

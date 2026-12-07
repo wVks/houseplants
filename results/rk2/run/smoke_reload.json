@@ -1,0 +1,10 @@
+{
+  "tensor_count": 504,
+  "all_finite": true,
+  "response": {
+    "answer": "Краткий ответ:\nПолив определяют по состоянию кома и внешнему виду растения, а не только по уров",
+    "output_tokens": 32,
+    "input_tokens": 272,
+    "truncated": true
+  }
+}

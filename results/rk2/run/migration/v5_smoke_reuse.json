@@ -1,0 +1,9 @@
+{
+  "source_fingerprint": "e93964e706e490a45df0baa0057e38c5bc5680d99bc31f3cc26124c67e0b6185",
+  "source": "/content/drive/MyDrive/houseplants_rk2_runs/e93964e706e4/trials/smoke",
+  "adapter_sha256": "94f7afe91f8883178dcbeef35287db6c1c60e8075853864bf53eb22cfaeffdb8",
+  "optimizer_updates": 2,
+  "reference_digest": "c41194e85f75a05d08b14a9193b3d9cfa7fc56eda175650b842ed8e3c63dc8ac",
+  "checkpoints_copied": false,
+  "reason": "v5 optimizer completed; only Column-to-JSON export failed"
+}

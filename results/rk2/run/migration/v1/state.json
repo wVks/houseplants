@@ -1,0 +1,12 @@
+{
+  "fingerprint": "370352876e1a4326e45140429d3310021b008b484fe5e242c133f08b640c61fa",
+  "completed": [
+    "01_downloads",
+    "02_sft_candidates"
+  ],
+  "created_at": "2026-12-07T12:25:29.497670+00:00",
+  "durations_seconds": {
+    "01_downloads": 1.1002323700013221,
+    "02_sft_candidates": 7178.340759768
+  }
+}

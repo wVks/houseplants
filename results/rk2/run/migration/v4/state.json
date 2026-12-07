@@ -1,0 +1,28 @@
+{
+  "fingerprint": "40ebecac18e5072408d367dddd067af0a0b4534db48f8b14a85e679063fb1b29",
+  "created_at": "2026-12-07T19:20:32.172815+00:00",
+  "completed": [
+    "01_downloads",
+    "02_sft_candidates",
+    "03_review_audit",
+    "04_preferences"
+  ],
+  "reused_stages": {
+    "02_sft_candidates": {
+      "source_fingerprint": "370352876e1a4326e45140429d3310021b008b484fe5e242c133f08b640c61fa",
+      "sha256": "60d46577ecb419be63914d45dcb8863811e4f52972935ce55b0b6466d1f105e0"
+    }
+  },
+  "note": "Downloads are checked again each session; 216 original SFT candidates reused with exact byte hash.",
+  "durations_seconds": {
+    "01_downloads": 162.14004263700008,
+    "03_review_audit": 0.1537506149999217,
+    "04_preferences": 0.28221967800004677
+  },
+  "status": "interrupted",
+  "error": {
+    "type": "RuntimeError",
+    "message": "Этап 05_smoke_dpo, код 1. Лог: /content/drive/MyDrive/houseplants_rk2_runs/40ebecac18e5/logs/05_smoke_dpo.log",
+    "at": "2026-12-07T19:24:44.107847+00:00"
+  }
+}

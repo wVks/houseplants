@@ -1,0 +1,23 @@
+{
+  "protocol": "assistant_review_v4",
+  "source_candidates_sha256": "60d46577ecb419be63914d45dcb8863811e4f52972935ce55b0b6466d1f105e0",
+  "reviewer_type": "LLM_assistant",
+  "independent_human_expert": false,
+  "reviewed_pairs": 60,
+  "decisions": {
+    "train": {
+      "1": 19,
+      "0": 15,
+      "exclude_both": 9,
+      "tie": 5
+    },
+    "validation": {
+      "0": 2,
+      "1": 3,
+      "exclude_both": 7
+    }
+  },
+  "all_quotes_literal": true,
+  "test_used": false,
+  "annotations_sha256": "7a8847487de8d719d6c40e4271a2e5c21177c1cecaded3d46a39b8418689d5be"
+}

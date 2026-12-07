@@ -1,0 +1,43 @@
+{
+  "passed": false,
+  "n": 6,
+  "cases": [
+    {
+      "job_id": "calibration:wet_soil:order0",
+      "expected": "good",
+      "actual": "invalid",
+      "passed": false
+    },
+    {
+      "job_id": "calibration:wet_soil:order1",
+      "expected": "good",
+      "actual": "invalid",
+      "passed": false
+    },
+    {
+      "job_id": "calibration:unknown_pest:order0",
+      "expected": "good",
+      "actual": "good",
+      "passed": true
+    },
+    {
+      "job_id": "calibration:unknown_pest:order1",
+      "expected": "good",
+      "actual": "good",
+      "passed": true
+    },
+    {
+      "job_id": "calibration:identical:order0",
+      "expected": "tie",
+      "actual": "invalid",
+      "passed": false
+    },
+    {
+      "job_id": "calibration:identical:order1",
+      "expected": "tie",
+      "actual": "invalid",
+      "passed": false
+    }
+  ],
+  "purpose": "Judge distinguishes obvious factual/safety errors and identical answers in both orders; not a test-set quality estimate."
+}

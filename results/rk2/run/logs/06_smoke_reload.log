@@ -1,0 +1,9 @@
+
+2026-12-07T20:43:21.940034+00:00 ['/usr/bin/python3', '-m', 'rk2.verify_adapter', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/0938a6edffe1', '--smoke']
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:15<00:15, 15.03s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:25<00:00, 12.05s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:25<00:00, 12.50s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.

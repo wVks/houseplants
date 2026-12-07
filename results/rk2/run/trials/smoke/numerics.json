@@ -1,0 +1,34 @@
+{
+  "optimizer_steps_attempted": 2,
+  "optimizer_updates": 2,
+  "amp_skipped_steps": 0,
+  "max_amp_skips": 3,
+  "events": [
+    {
+      "step": 1,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 2,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    }
+  ],
+  "last_logs": {
+    "eval_loss": 0.6940702199935913,
+    "eval_model_preparation_time": 0.0081,
+    "eval_runtime": 2.1642,
+    "eval_samples_per_second": 1.848,
+    "eval_steps_per_second": 1.848,
+    "eval_rewards/chosen": 0.0066699981689453125,
+    "eval_rewards/rejected": 0.008384132757782936,
+    "eval_rewards/accuracies": 0.75,
+    "eval_rewards/margins": -0.0017141348216682673,
+    "eval_logps/chosen": -143.39627075195312,
+    "eval_logps/rejected": -162.328369140625,
+    "eval_logits/chosen": -2.8348703384399414,
+    "eval_logits/rejected": -2.84881329536438,
+    "epoch": 0.25
+  }
+}

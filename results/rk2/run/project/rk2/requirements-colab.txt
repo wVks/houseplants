@@ -1,0 +1,14 @@
+# Отдельные зависимости РК2; стек РК1 сохранён, добавлены TRL и PDF.
+torch==2.8.0
+transformers==4.56.2
+peft==0.17.1
+accelerate==1.10.1
+datasets==4.1.1
+trl==0.23.1
+bitsandbytes==0.47.0
+safetensors==0.6.2
+numpy==2.2.6
+matplotlib==3.10.6
+reportlab==4.4.4
+lm-format-enforcer==0.11.3
+interegular==0.3.3

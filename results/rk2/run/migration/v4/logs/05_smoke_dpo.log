@@ -1,0 +1,104 @@
+
+2026-12-07T19:23:19.144963+00:00 ['/usr/bin/python3', '-m', 'rk2.train', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/40ebecac18e5', '--smoke']
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796671412.896666    3062 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.14s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:26<00:00, 12.66s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:26<00:00, 13.33s/it]
+Using the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+
+Extracting prompt in train dataset:   0%|          | 0/8 [00:00<?, ? examples/s]
+Extracting prompt in train dataset: 100%|██████████| 8/8 [00:00<00:00, 364.40 examples/s]
+
+Applying chat template to train dataset:   0%|          | 0/8 [00:00<?, ? examples/s]
+Applying chat template to train dataset: 100%|██████████| 8/8 [00:00<00:00, 1556.26 examples/s]
+
+Tokenizing train dataset:   0%|          | 0/8 [00:00<?, ? examples/s]
+Tokenizing train dataset: 100%|██████████| 8/8 [00:00<00:00, 323.78 examples/s]
+
+Extracting prompt in eval dataset:   0%|          | 0/4 [00:00<?, ? examples/s]
+Extracting prompt in eval dataset: 100%|██████████| 4/4 [00:00<00:00, 884.73 examples/s]
+
+Applying chat template to eval dataset:   0%|          | 0/4 [00:00<?, ? examples/s]
+Applying chat template to eval dataset: 100%|██████████| 4/4 [00:00<00:00, 863.11 examples/s]
+
+Tokenizing eval dataset:   0%|          | 0/4 [00:00<?, ? examples/s]
+Tokenizing eval dataset: 100%|██████████| 4/4 [00:00<00:00, 182.67 examples/s]
+
+Eval dataset reference log probs:   0%|          | 0/4 [00:00<?, ?it/s]
+Eval dataset reference log probs:  25%|██▌       | 1/4 [00:01<00:05,  1.74s/it]
+Eval dataset reference log probs:  50%|█████     | 2/4 [00:02<00:02,  1.02s/it]
+Eval dataset reference log probs:  75%|███████▌  | 3/4 [00:02<00:00,  1.21it/s]
+Eval dataset reference log probs: 100%|██████████| 4/4 [00:03<00:00,  1.42it/s]
+Eval dataset reference log probs: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 50%|█████     | 2/4 [00:00<00:00,  4.01it/s]
+ 75%|███████▌  | 3/4 [00:01<00:00,  2.56it/s]
+100%|██████████| 4/4 [00:01<00:00,  2.33it/s]
+100%|██████████| 4/4 [00:01<00:00,  2.51it/s]
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+
+Train dataset reference log probs:   0%|          | 0/8 [00:00<?, ?it/s]
+Train dataset reference log probs:  12%|█▎        | 1/8 [00:01<00:08,  1.19s/it]
+Train dataset reference log probs:  25%|██▌       | 2/8 [00:02<00:07,  1.18s/it]
+Train dataset reference log probs:  38%|███▊      | 3/8 [00:03<00:05,  1.14s/it]
+Train dataset reference log probs:  50%|█████     | 4/8 [00:04<00:04,  1.15s/it]
+Train dataset reference log probs:  62%|██████▎   | 5/8 [00:05<00:03,  1.11s/it]
+Train dataset reference log probs:  75%|███████▌  | 6/8 [00:06<00:02,  1.08s/it]
+Train dataset reference log probs:  88%|████████▊ | 7/8 [00:07<00:01,  1.06s/it]
+Train dataset reference log probs: 100%|██████████| 8/8 [00:08<00:00,  1.06s/it]
+Train dataset reference log probs: 100%|██████████| 8/8 [00:08<00:00,  1.10s/it]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+ 50%|█████     | 1/2 [00:01<00:01,  1.88s/it]Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/houseplants_rk2_recovery_qp3092qk/houseplants_rk2/rk2/train.py", line 198, in <module>
+    train(args.run_dir, args.trial or config()["trials"][0]["name"], args.smoke)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/houseplants_rk2_recovery_qp3092qk/houseplants_rk2/rk2/train.py", line 138, in train
+    training = trainer.train(resume_from_checkpoint=checkpoint)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/trainer.py", line 2328, in train
+    return inner_training_loop(
+        args=args,
+    ...<2 lines>...
+        ignore_keys_for_eval=ignore_keys_for_eval,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/trainer.py", line 2754, in _inner_training_loop
+    self._maybe_log_save_evaluate(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        tr_loss,
+        ^^^^^^^^
+    ...<6 lines>...
+        learning_rate=learning_rate,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/trainer.py", line 3223, in _maybe_log_save_evaluate
+    self.log(logs, start_time)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/trl/trainer/dpo_trainer.py", line 1941, in log
+    return super().log(logs, start_time)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/trainer.py", line 3790, in log
+    self.control = self.callback_handler.on_log(self.args, self.state, self.control, logs)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/trainer_callback.py", line 549, in on_log
+    return self.call_event("on_log", args, state, control, logs=logs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/trainer_callback.py", line 556, in call_event
+    result = getattr(callback, event)(
+        args,
+    ...<8 lines>...
+        **kwargs,
+    )
+  File "/content/houseplants_rk2_recovery_qp3092qk/houseplants_rk2/rk2/train.py", line 58, in on_log
+    raise RuntimeError("Неконечные значения в DPO loss/rewards/градиентах")
+RuntimeError: Неконечные значения в DPO loss/rewards/градиентах
+
+ 50%|█████     | 1/2 [00:02<00:02,  2.43s/it]

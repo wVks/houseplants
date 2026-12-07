@@ -1,0 +1,152 @@
+{
+  "trial": {
+    "name": "beta020_lr1e5",
+    "beta": 0.2,
+    "learning_rate": 1e-05
+  },
+  "smoke": false,
+  "train_pairs": 34,
+  "validation_pairs": 5,
+  "sft_sha256": "cf59e34d24fba2b10dc971fcfdf4f809def7effb042b087615c4882353ed2924",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "reference": "frozen RK1 SFT adapter, NOT base model with adapters disabled",
+  "reference_unchanged": true,
+  "policy_changed": true,
+  "initial_adapter_digest": "c41194e85f75a05d08b14a9193b3d9cfa7fc56eda175650b842ed8e3c63dc8ac",
+  "final_reference_digest": "c41194e85f75a05d08b14a9193b3d9cfa7fc56eda175650b842ed8e3c63dc8ac",
+  "initial_metrics": {
+    "eval_loss": 0.6931465864181519,
+    "eval_model_preparation_time": 0.008,
+    "eval_runtime": 2.9273,
+    "eval_samples_per_second": 1.708,
+    "eval_steps_per_second": 1.708,
+    "eval_rewards/chosen": -6.103515488575795e-07,
+    "eval_rewards/rejected": -1.8310547602595761e-06,
+    "eval_rewards/accuracies": 0.4000000059604645,
+    "eval_rewards/margins": 1.220703097715159e-06,
+    "eval_logps/chosen": -142.0984344482422,
+    "eval_logps/rejected": -153.71531677246094,
+    "eval_logits/chosen": -2.8297276496887207,
+    "eval_logits/rejected": -2.8448901176452637
+  },
+  "validation_metrics": {
+    "eval_loss": 0.7206060290336609,
+    "eval_model_preparation_time": 0.008,
+    "eval_runtime": 2.9399,
+    "eval_samples_per_second": 1.701,
+    "eval_steps_per_second": 1.701,
+    "eval_rewards/chosen": -0.10205201059579849,
+    "eval_rewards/rejected": -0.04926483705639839,
+    "eval_rewards/accuracies": 0.4000000059604645,
+    "eval_rewards/margins": -0.0527871735394001,
+    "eval_logps/chosen": -142.6086883544922,
+    "eval_logps/rejected": -153.96163940429688,
+    "eval_logits/chosen": -2.8272690773010254,
+    "eval_logits/rejected": -2.8429903984069824,
+    "epoch": 3.0
+  },
+  "training_metrics": {
+    "train_runtime": 215.2951,
+    "train_samples_per_second": 0.474,
+    "train_steps_per_second": 0.07,
+    "total_flos": 0.0,
+    "train_loss": 0.31027451157569885,
+    "epoch": 3.0
+  },
+  "best_checkpoint": "/content/drive/MyDrive/houseplants_rk2_runs/0938a6edffe1/trials/beta020_lr1e5/checkpoints/checkpoint-5",
+  "steps": 15,
+  "elapsed_seconds_this_attempt": 265.0282233799999,
+  "numerics": {
+    "optimizer_steps_attempted": 15,
+    "optimizer_updates": 15,
+    "amp_skipped_steps": 0,
+    "max_amp_skips": 3,
+    "events": [
+      {
+        "step": 1,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 2,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 3,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 4,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 5,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 6,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 7,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 8,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 9,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 10,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 11,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 12,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 13,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 14,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      },
+      {
+        "step": 15,
+        "optimizer_step_skipped": false,
+        "loss_scale": 32.0
+      }
+    ],
+    "last_logs": {
+      "train_runtime": 215.2951,
+      "train_samples_per_second": 0.474,
+      "train_steps_per_second": 0.07,
+      "total_flos": 0.0,
+      "train_loss": 0.31027451157569885,
+      "epoch": 3.0
+    }
+  },
+  "peak_gpu_memory_gib": 4.736464500427246,
+  "adapter_sha256": "f1d456a823f40d100b31a358e4fff3c66c3a256b4a777925a5537bdf7c8c98bf"
+}

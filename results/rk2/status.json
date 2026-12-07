@@ -1,0 +1,11 @@
+{
+  "computed": true,
+  "editorial_review_pending": false,
+  "source_fingerprint": "0938a6edffe1179be417c7cfabaf4f3f91e9892d50c0669bf898c84d51a45325",
+  "final_report_pages": 9,
+  "overall_improvement_demonstrated": false,
+  "qualitative_review_cases": 6,
+  "primary_judge_metrics_unchanged": true,
+  "training_after_test": false,
+  "note": "Final analysis of fixed GPU results, including negative result and limitations. Raw run is unchanged."
+}

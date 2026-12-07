@@ -1,0 +1,53 @@
+
+2026-12-07T15:24:09.760800+00:00 ['/usr/bin/python3', '-m', 'rk2.judge', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/667910998397', '--mode', 'preferences']
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796657057.201875   48549 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:17<00:52, 17.63s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:35<00:35, 17.68s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:53<00:17, 17.86s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:09<00:00, 17.05s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:09<00:00, 17.31s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+judge/calibration: 1/6 valid=False; total=1/6
+judge/calibration: 2/6 valid=False; total=2/6
+judge/calibration: 3/6 valid=True; total=3/6
+judge/calibration: 4/6 valid=True; total=4/6
+judge/calibration: 5/6 valid=False; total=5/6
+judge/calibration: 6/6 valid=False; total=6/6
+Judge calibration: {'passed': False, 'n': 6, 'cases': [{'job_id': 'calibration:wet_soil:order0', 'expected': 'good', 'actual': 'invalid', 'passed': False}, {'job_id': 'calibration:wet_soil:order1', 'expected': 'good', 'actual': 'invalid', 'passed': False}, {'job_id': 'calibration:unknown_pest:order0', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:unknown_pest:order1', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:identical:order0', 'expected': 'tie', 'actual': 'invalid', 'passed': False}, {'job_id': 'calibration:identical:order1', 'expected': 'tie', 'actual': 'invalid', 'passed': False}], 'purpose': 'Judge distinguishes obvious factual/safety errors and identical answers in both orders; not a test-set quality estimate.'}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/houseplants_rk2_recovery_yp4fmypz/houseplants_rk2/rk2/judge.py", line 173, in <module>
+    judge(args.run_dir, args.mode)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/houseplants_rk2_recovery_yp4fmypz/houseplants_rk2/rk2/judge.py", line 149, in judge
+    raise RuntimeError('Судья не прошёл контроль качества. Основное ранжирование не запускается; передайте диагностический архив в чат.')
+RuntimeError: Судья не прошёл контроль качества. Основное ранжирование не запускается; передайте диагностический архив в чат.
+
+2026-12-07T15:40:04.987550+00:00 ['/usr/bin/python3', '-m', 'rk2.judge', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/667910998397', '--mode', 'preferences']
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796658013.490512   52548 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:17<00:52, 17.63s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:35<00:35, 17.60s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:52<00:17, 17.68s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:09<00:00, 17.03s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:09<00:00, 17.25s/it]
+Judge calibration: {'passed': False, 'n': 6, 'cases': [{'job_id': 'calibration:wet_soil:order0', 'expected': 'good', 'actual': 'invalid', 'passed': False}, {'job_id': 'calibration:wet_soil:order1', 'expected': 'good', 'actual': 'invalid', 'passed': False}, {'job_id': 'calibration:unknown_pest:order0', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:unknown_pest:order1', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:identical:order0', 'expected': 'tie', 'actual': 'invalid', 'passed': False}, {'job_id': 'calibration:identical:order1', 'expected': 'tie', 'actual': 'invalid', 'passed': False}], 'purpose': 'Judge distinguishes obvious factual/safety errors and identical answers in both orders; not a test-set quality estimate.'}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/houseplants_rk2_recovery_yp4fmypz/houseplants_rk2/rk2/judge.py", line 173, in <module>
+    judge(args.run_dir, args.mode)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/houseplants_rk2_recovery_yp4fmypz/houseplants_rk2/rk2/judge.py", line 149, in judge
+    raise RuntimeError('Судья не прошёл контроль качества. Основное ранжирование не запускается; передайте диагностический архив в чат.')
+RuntimeError: Судья не прошёл контроль качества. Основное ранжирование не запускается; передайте диагностический архив в чат.

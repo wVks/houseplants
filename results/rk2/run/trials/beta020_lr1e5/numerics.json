@@ -1,0 +1,99 @@
+{
+  "optimizer_steps_attempted": 15,
+  "optimizer_updates": 15,
+  "amp_skipped_steps": 0,
+  "max_amp_skips": 3,
+  "events": [
+    {
+      "step": 1,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 2,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 3,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 4,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 5,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 6,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 7,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 8,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 9,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 10,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 11,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 12,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 13,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 14,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    },
+    {
+      "step": 15,
+      "optimizer_step_skipped": false,
+      "loss_scale": 32.0
+    }
+  ],
+  "last_logs": {
+    "eval_loss": 0.7206060290336609,
+    "eval_model_preparation_time": 0.008,
+    "eval_runtime": 2.9399,
+    "eval_samples_per_second": 1.701,
+    "eval_steps_per_second": 1.701,
+    "eval_rewards/chosen": -0.10205201059579849,
+    "eval_rewards/rejected": -0.04926483705639839,
+    "eval_rewards/accuracies": 0.4000000059604645,
+    "eval_rewards/margins": -0.0527871735394001,
+    "eval_logps/chosen": -142.6086883544922,
+    "eval_logps/rejected": -153.96163940429688,
+    "eval_logits/chosen": -2.8272690773010254,
+    "eval_logits/rejected": -2.8429903984069824,
+    "epoch": 3.0
+  }
+}

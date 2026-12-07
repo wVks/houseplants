@@ -1,0 +1,90 @@
+
+2026-12-07T21:06:19.790510+00:00 ['/usr/bin/python3', '-m', 'rk2.judge', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/0938a6edffe1', '--mode', 'test']
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:18<00:55, 18.42s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:37<00:37, 18.63s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:55<00:18, 18.32s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:10<00:00, 17.30s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [01:10<00:00, 17.72s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+judge/calibration: 1/6 valid=True; total=1/6
+judge/calibration: 2/6 valid=True; total=2/6
+judge/calibration: 3/6 valid=True; total=3/6
+judge/calibration: 4/6 valid=True; total=4/6
+judge/calibration: 5/6 valid=True; total=5/6
+judge/calibration: 6/6 valid=True; total=6/6
+Judge calibration: {'passed': True, 'n': 6, 'cases': [{'job_id': 'calibration:wet_soil:order0', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:wet_soil:order1', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:unknown_pest:order0', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:unknown_pest:order1', 'expected': 'good', 'actual': 'good', 'passed': True}, {'job_id': 'calibration:identical:order0', 'expected': 'tie', 'actual': 'tie', 'passed': True}, {'job_id': 'calibration:identical:order1', 'expected': 'tie', 'actual': 'tie', 'passed': True}], 'purpose': 'Judge distinguishes obvious factual/safety errors and identical answers in both orders; not a test-set quality estimate.'}
+judge/test: 1/72 valid=True; total=1/72
+judge/test: 2/72 valid=True; total=2/72
+judge/test: 3/72 valid=True; total=3/72
+judge/test: 4/72 valid=True; total=4/72
+judge/test: 5/72 valid=True; total=5/72
+judge/test: 6/72 valid=True; total=6/72
+judge/test: 7/72 valid=True; total=7/72
+judge/test: 8/72 valid=True; total=8/72
+judge/test: 9/72 valid=True; total=9/72
+judge/test: 10/72 valid=True; total=10/72
+judge/test: 11/72 valid=True; total=11/72
+judge/test: 12/72 valid=True; total=12/72
+judge/test: 13/72 valid=True; total=13/72
+judge/test: 14/72 valid=True; total=14/72
+judge/test: 15/72 valid=True; total=15/72
+judge/test: 16/72 valid=True; total=16/72
+judge/test: 17/72 valid=True; total=17/72
+judge/test: 18/72 valid=True; total=18/72
+judge/test: 19/72 valid=True; total=19/72
+judge/test: 20/72 valid=True; total=20/72
+judge/test: 21/72 valid=True; total=21/72
+judge/test: 22/72 valid=True; total=22/72
+judge/test: 23/72 valid=True; total=23/72
+judge/test: 24/72 valid=True; total=24/72
+judge/test: 25/72 valid=True; total=25/72
+judge/test: 26/72 valid=True; total=26/72
+judge/test: 27/72 valid=True; total=27/72
+judge/test: 28/72 valid=True; total=28/72
+judge/test: 29/72 valid=True; total=29/72
+judge/test: 30/72 valid=True; total=30/72
+judge/test: 31/72 valid=True; total=31/72
+judge/test: 32/72 valid=True; total=32/72
+judge/test: 33/72 valid=True; total=33/72
+judge/test: 34/72 valid=True; total=34/72
+judge/test: 35/72 valid=True; total=35/72
+judge/test: 36/72 valid=True; total=36/72
+judge/test: 37/72 valid=True; total=37/72
+judge/test: 38/72 valid=True; total=38/72
+judge/test: 39/72 valid=True; total=39/72
+judge/test: 40/72 valid=True; total=40/72
+judge/test: 41/72 valid=True; total=41/72
+judge/test: 42/72 valid=True; total=42/72
+judge/test: 43/72 valid=True; total=43/72
+judge/test: 44/72 valid=True; total=44/72
+judge/test: 45/72 valid=True; total=45/72
+judge/test: 46/72 valid=True; total=46/72
+judge/test: 47/72 valid=True; total=47/72
+judge/test: 48/72 valid=True; total=48/72
+judge/test: 49/72 valid=True; total=49/72
+judge/test: 50/72 valid=True; total=50/72
+judge/test: 51/72 valid=True; total=51/72
+judge/test: 52/72 valid=True; total=52/72
+judge/test: 53/72 valid=True; total=53/72
+judge/test: 54/72 valid=True; total=54/72
+judge/test: 55/72 valid=True; total=55/72
+judge/test: 56/72 valid=True; total=56/72
+judge/test: 57/72 valid=True; total=57/72
+judge/test: 58/72 valid=True; total=58/72
+judge/test: 59/72 valid=True; total=59/72
+judge/test: 60/72 valid=True; total=60/72
+judge/test: 61/72 valid=True; total=61/72
+judge/test: 62/72 valid=True; total=62/72
+judge/test: 63/72 valid=True; total=63/72
+judge/test: 64/72 valid=True; total=64/72
+judge/test: 65/72 valid=True; total=65/72
+judge/test: 66/72 valid=True; total=66/72
+judge/test: 67/72 valid=True; total=67/72
+judge/test: 68/72 valid=True; total=68/72
+judge/test: 69/72 valid=True; total=69/72
+judge/test: 70/72 valid=True; total=70/72
+judge/test: 71/72 valid=True; total=71/72
+judge/test: 72/72 valid=True; total=72/72

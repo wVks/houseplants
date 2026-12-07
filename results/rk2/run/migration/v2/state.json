@@ -1,0 +1,24 @@
+{
+  "fingerprint": "66791099839726c408e6ae79ac84d262a90c70a4a70915095ba60aee2f08222e",
+  "created_at": "2026-12-07T15:24:04.452401+00:00",
+  "completed": [
+    "01_downloads",
+    "02_sft_candidates"
+  ],
+  "reused_stages": {
+    "02_sft_candidates": {
+      "source_fingerprint": "370352876e1a4326e45140429d3310021b008b484fe5e242c133f08b640c61fa",
+      "sha256": "60d46577ecb419be63914d45dcb8863811e4f52972935ce55b0b6466d1f105e0"
+    }
+  },
+  "note": "Downloads are checked again each session; 216 original SFT candidates reused with exact byte hash.",
+  "durations_seconds": {
+    "01_downloads": 0.9910558580013458
+  },
+  "status": "interrupted",
+  "error": {
+    "type": "RuntimeError",
+    "message": "Этап 03_rank_candidates, код 1. Лог: /content/drive/MyDrive/houseplants_rk2_runs/667910998397/logs/03_rank_candidates.log",
+    "at": "2026-12-07T15:41:34.180370+00:00"
+  }
+}

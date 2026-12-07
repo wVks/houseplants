@@ -1,0 +1,112 @@
+{
+  "source_fingerprint": "0938a6edffe1179be417c7cfabaf4f3f91e9892d50c0669bf898c84d51a45325",
+  "elapsed_seconds": 2307.159874,
+  "n": 36,
+  "trials": [
+    {
+      "name": "beta010_lr5e6",
+      "beta": 0.1,
+      "learning_rate": 5e-06,
+      "validation_accuracy": 0.6000000238418579,
+      "validation_margin_unscaled": -0.08932800963521004,
+      "validation_loss": 0.6976636648178101,
+      "best_step": 5,
+      "best_epoch": 1.0,
+      "first_train_loss": 0.6931,
+      "last_train_loss": 0.3783,
+      "epoch_validation": [
+        {
+          "step": 5,
+          "epoch": 1.0,
+          "loss": 0.6976636648178101,
+          "accuracy": 0.6000000238418579,
+          "margin": -0.008932800963521004
+        },
+        {
+          "step": 10,
+          "epoch": 2.0,
+          "loss": 0.7062240839004517,
+          "accuracy": 0.20000000298023224,
+          "margin": -0.025716399773955345
+        },
+        {
+          "step": 15,
+          "epoch": 3.0,
+          "loss": 0.7109662890434265,
+          "accuracy": 0.0,
+          "margin": -0.03501800447702408
+        }
+      ],
+      "steps": 15,
+      "optimizer_updates": 15,
+      "amp_skips": 0,
+      "peak_gpu_memory_gib": 4.736464500427246
+    },
+    {
+      "name": "beta020_lr1e5",
+      "beta": 0.2,
+      "learning_rate": 1e-05,
+      "validation_accuracy": 0.4000000059604645,
+      "validation_margin_unscaled": -0.2639358676970005,
+      "validation_loss": 0.7206060290336609,
+      "best_step": 5,
+      "best_epoch": 1.0,
+      "first_train_loss": 0.6931,
+      "last_train_loss": 0.0511,
+      "epoch_validation": [
+        {
+          "step": 5,
+          "epoch": 1.0,
+          "loss": 0.7206060290336609,
+          "accuracy": 0.4000000059604645,
+          "margin": -0.0527871735394001
+        },
+        {
+          "step": 10,
+          "epoch": 2.0,
+          "loss": 0.7527743577957153,
+          "accuracy": 0.0,
+          "margin": -0.11234681308269501
+        },
+        {
+          "step": 15,
+          "epoch": 3.0,
+          "loss": 0.7662814855575562,
+          "accuracy": 0.0,
+          "margin": -0.13738036155700684
+        }
+      ],
+      "steps": 15,
+      "optimizer_updates": 15,
+      "amp_skips": 0,
+      "peak_gpu_memory_gib": 4.736464500427246
+    }
+  ],
+  "exactly_identical_ids": [
+    "monstera_pests_v0",
+    "snake_repot_v0",
+    "peace_watering_v0",
+    "ficus_wet_v0",
+    "orchid_uncertain_v0",
+    "jade_wet_v0",
+    "aloe_pests_v0"
+  ],
+  "exactly_identical_count": 7,
+  "textually_different_count": 29,
+  "exploratory_text_checks": {
+    "sft": {
+      "cjk_answers": 1,
+      "arabic_script_answers": 1,
+      "answers_80_to_150_words": 8
+    },
+    "dpo": {
+      "cjk_answers": 0,
+      "arabic_script_answers": 0,
+      "answers_80_to_150_words": 7
+    }
+  },
+  "training_and_selection_used_test": false,
+  "conclusion": "No demonstrated overall improvement over SFT; training fit increased while validation worsened. Local language gains coexist with unsupported recommendations.",
+  "bootstrap_warning": "The empirical [0,0] win-rate interval is degenerate because no DPO wins were observed. It is not evidence that the population win probability is exactly zero; judge error and plant clustering remain.",
+  "batch_and_cache_limit": "SFT is the frozen RK1 batch=1 baseline; DPO was generated at batch=2. Equal prompts, model, adapter origin and greedy token limit verified; floating-point batch/run variation is not separately controlled."
+}

@@ -1,0 +1,234 @@
+
+2026-12-07T20:49:13.279139+00:00 ['/usr/bin/python3', '-m', 'rk2.train', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/0938a6edffe1', '--trial', 'beta020_lr1e5']
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:14<00:14, 14.64s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 12.07s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 12.46s/it]
+Using the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+
+Extracting prompt in train dataset:   0%|          | 0/34 [00:00<?, ? examples/s]
+Extracting prompt in train dataset: 100%|██████████| 34/34 [00:00<00:00, 1664.37 examples/s]
+
+Applying chat template to train dataset:   0%|          | 0/34 [00:00<?, ? examples/s]
+Applying chat template to train dataset: 100%|██████████| 34/34 [00:00<00:00, 4174.41 examples/s]
+
+Tokenizing train dataset:   0%|          | 0/34 [00:00<?, ? examples/s]
+Tokenizing train dataset: 100%|██████████| 34/34 [00:00<00:00, 411.94 examples/s]
+
+Extracting prompt in eval dataset:   0%|          | 0/5 [00:00<?, ? examples/s]
+Extracting prompt in eval dataset: 100%|██████████| 5/5 [00:00<00:00, 1182.49 examples/s]
+
+Applying chat template to eval dataset:   0%|          | 0/5 [00:00<?, ? examples/s]
+Applying chat template to eval dataset: 100%|██████████| 5/5 [00:00<00:00, 1089.83 examples/s]
+
+Tokenizing eval dataset:   0%|          | 0/5 [00:00<?, ? examples/s]
+Tokenizing eval dataset: 100%|██████████| 5/5 [00:00<00:00, 343.32 examples/s]
+FP16 GradScaler initial scale: 32.0
+
+Eval dataset reference log probs:   0%|          | 0/5 [00:00<?, ?it/s]
+Eval dataset reference log probs:  20%|██        | 1/5 [00:01<00:06,  1.69s/it]
+Eval dataset reference log probs:  40%|████      | 2/5 [00:02<00:03,  1.03s/it]
+Eval dataset reference log probs:  60%|██████    | 3/5 [00:02<00:01,  1.16it/s]
+Eval dataset reference log probs:  80%|████████  | 4/5 [00:03<00:00,  1.34it/s]
+Eval dataset reference log probs: 100%|██████████| 5/5 [00:04<00:00,  1.47it/s]
+Eval dataset reference log probs: 100%|██████████| 5/5 [00:04<00:00,  1.23it/s]
+
+  0%|          | 0/5 [00:00<?, ?it/s]
+ 40%|████      | 2/5 [00:00<00:00,  3.54it/s]
+ 60%|██████    | 3/5 [00:01<00:00,  2.30it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.06it/s]
+100%|██████████| 5/5 [00:02<00:00,  1.97it/s]
+100%|██████████| 5/5 [00:02<00:00,  2.10it/s]
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+
+Train dataset reference log probs:   0%|          | 0/34 [00:00<?, ?it/s]
+Train dataset reference log probs:   3%|▎         | 1/34 [00:01<00:36,  1.10s/it]
+Train dataset reference log probs:   6%|▌         | 2/34 [00:02<00:34,  1.07s/it]
+Train dataset reference log probs:   9%|▉         | 3/34 [00:03<00:32,  1.04s/it]
+Train dataset reference log probs:  12%|█▏        | 4/34 [00:04<00:31,  1.04s/it]
+Train dataset reference log probs:  15%|█▍        | 5/34 [00:05<00:29,  1.03s/it]
+Train dataset reference log probs:  18%|█▊        | 6/34 [00:06<00:27,  1.00it/s]
+Train dataset reference log probs:  21%|██        | 7/34 [00:07<00:26,  1.03it/s]
+Train dataset reference log probs:  24%|██▎       | 8/34 [00:08<00:25,  1.03it/s]
+Train dataset reference log probs:  26%|██▋       | 9/34 [00:09<00:24,  1.02it/s]
+Train dataset reference log probs:  29%|██▉       | 10/34 [00:10<00:23,  1.02it/s]
+Train dataset reference log probs:  32%|███▏      | 11/34 [00:10<00:22,  1.02it/s]
+Train dataset reference log probs:  35%|███▌      | 12/34 [00:11<00:21,  1.02it/s]
+Train dataset reference log probs:  38%|███▊      | 13/34 [00:12<00:20,  1.02it/s]
+Train dataset reference log probs:  41%|████      | 14/34 [00:13<00:18,  1.06it/s]
+Train dataset reference log probs:  44%|████▍     | 15/34 [00:14<00:18,  1.04it/s]
+Train dataset reference log probs:  47%|████▋     | 16/34 [00:15<00:17,  1.01it/s]
+Train dataset reference log probs:  50%|█████     | 17/34 [00:16<00:16,  1.00it/s]
+Train dataset reference log probs:  53%|█████▎    | 18/34 [00:17<00:16,  1.00s/it]
+Train dataset reference log probs:  56%|█████▌    | 19/34 [00:18<00:14,  1.00it/s]
+Train dataset reference log probs:  59%|█████▉    | 20/34 [00:19<00:13,  1.01it/s]
+Train dataset reference log probs:  62%|██████▏   | 21/34 [00:20<00:12,  1.04it/s]
+Train dataset reference log probs:  65%|██████▍   | 22/34 [00:21<00:11,  1.05it/s]
+Train dataset reference log probs:  68%|██████▊   | 23/34 [00:22<00:10,  1.05it/s]
+Train dataset reference log probs:  71%|███████   | 24/34 [00:23<00:09,  1.05it/s]
+Train dataset reference log probs:  74%|███████▎  | 25/34 [00:24<00:08,  1.08it/s]
+Train dataset reference log probs:  76%|███████▋  | 26/34 [00:25<00:07,  1.06it/s]
+Train dataset reference log probs:  79%|███████▉  | 27/34 [00:26<00:06,  1.07it/s]
+Train dataset reference log probs:  82%|████████▏ | 28/34 [00:27<00:05,  1.07it/s]
+Train dataset reference log probs:  85%|████████▌ | 29/34 [00:28<00:04,  1.06it/s]
+Train dataset reference log probs:  88%|████████▊ | 30/34 [00:29<00:03,  1.01it/s]
+Train dataset reference log probs:  91%|█████████ | 31/34 [00:30<00:02,  1.00it/s]
+Train dataset reference log probs:  94%|█████████▍| 32/34 [00:31<00:01,  1.01it/s]
+Train dataset reference log probs:  97%|█████████▋| 33/34 [00:32<00:01,  1.04s/it]
+Train dataset reference log probs: 100%|██████████| 34/34 [00:33<00:00,  1.00it/s]
+Train dataset reference log probs: 100%|██████████| 34/34 [00:33<00:00,  1.02it/s]
+
+  0%|          | 0/15 [00:00<?, ?it/s]
+  7%|▋         | 1/15 [00:15<03:39, 15.67s/it]
+                                              
+{'loss': 0.6931, 'grad_norm': 31.3304386138916, 'learning_rate': 0.0, 'rewards/chosen': 0.0, 'rewards/rejected': 0.0, 'rewards/accuracies': 0.0, 'rewards/margins': 0.0, 'logps/chosen': -120.57453155517578, 'logps/rejected': -168.28201293945312, 'logits/chosen': -2.8794920444488525, 'logits/rejected': -2.8612685203552246, 'epoch': 0.24}
+
+  7%|▋         | 1/15 [00:15<03:39, 15.67s/it]
+ 13%|█▎        | 2/15 [00:30<03:18, 15.25s/it]
+                                              
+{'loss': 0.6931, 'grad_norm': 31.41802978515625, 'learning_rate': 5e-06, 'rewards/chosen': 0.0, 'rewards/rejected': 0.0, 'rewards/accuracies': 0.0, 'rewards/margins': 0.0, 'logps/chosen': -153.1031036376953, 'logps/rejected': -149.78475952148438, 'logits/chosen': -2.8739895820617676, 'logits/rejected': -2.818589925765991, 'epoch': 0.47}
+
+ 13%|█▎        | 2/15 [00:30<03:18, 15.25s/it]
+ 20%|██        | 3/15 [00:45<03:00, 15.06s/it]
+                                              
+{'loss': 0.6871, 'grad_norm': 32.154048919677734, 'learning_rate': 1e-05, 'rewards/chosen': 0.02584533765912056, 'rewards/rejected': 0.013353729620575905, 'rewards/accuracies': 0.5, 'rewards/margins': 0.012491609901189804, 'logps/chosen': -129.83709716796875, 'logps/rejected': -170.07713317871094, 'logits/chosen': -2.900294303894043, 'logits/rejected': -2.875595808029175, 'epoch': 0.71}
+
+ 20%|██        | 3/15 [00:45<03:00, 15.06s/it]
+ 27%|██▋       | 4/15 [01:00<02:44, 14.99s/it]
+                                              
+{'loss': 0.694, 'grad_norm': 30.396825790405273, 'learning_rate': 9.854709087130261e-06, 'rewards/chosen': 0.001716994447633624, 'rewards/rejected': 0.0007604584097862244, 'rewards/accuracies': 0.375, 'rewards/margins': 0.0009565348736941814, 'logps/chosen': -146.8056640625, 'logps/rejected': -168.85487365722656, 'logits/chosen': -2.870269298553467, 'logits/rejected': -2.7959845066070557, 'epoch': 0.94}
+
+ 27%|██▋       | 4/15 [01:00<02:44, 14.99s/it]
+ 33%|███▎      | 5/15 [01:04<01:50, 11.02s/it]
+                                              
+{'loss': 0.7089, 'grad_norm': 74.4930419921875, 'learning_rate': 9.427280128266049e-06, 'rewards/chosen': 0.02979431115090847, 'rewards/rejected': 0.0604095458984375, 'rewards/accuracies': 0.5, 'rewards/margins': -0.03061523661017418, 'logps/chosen': -199.96542358398438, 'logps/rejected': -163.16322326660156, 'logits/chosen': -2.861859083175659, 'logits/rejected': -2.7885589599609375, 'epoch': 1.0}
+
+ 33%|███▎      | 5/15 [01:04<01:50, 11.02s/it]
+
+  0%|          | 0/5 [00:00<?, ?it/s][A
+
+ 40%|████      | 2/5 [00:00<00:00,  3.28it/s][A
+
+ 60%|██████    | 3/5 [00:01<00:00,  2.20it/s][A
+
+ 80%|████████  | 4/5 [00:01<00:00,  1.99it/s][A
+
+100%|██████████| 5/5 [00:02<00:00,  1.91it/s][A
+                                              
+
+                                             
+[A{'eval_loss': 0.7206060290336609, 'eval_model_preparation_time': 0.008, 'eval_runtime': 3.0076, 'eval_samples_per_second': 1.662, 'eval_steps_per_second': 1.662, 'eval_rewards/chosen': -0.10205201059579849, 'eval_rewards/rejected': -0.04926483705639839, 'eval_rewards/accuracies': 0.4000000059604645, 'eval_rewards/margins': -0.0527871735394001, 'eval_logps/chosen': -142.6086883544922, 'eval_logps/rejected': -153.96163940429688, 'eval_logits/chosen': -2.8272690773010254, 'eval_logits/rejected': -2.8429903984069824, 'epoch': 1.0}
+
+ 33%|███▎      | 5/15 [01:07<01:50, 11.02s/it]
+
+100%|██████████| 5/5 [00:02<00:00,  1.91it/s][A
+
+                                             [AUsing the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+
+ 40%|████      | 6/15 [01:26<02:12, 14.77s/it]
+                                              
+{'loss': 0.2768, 'grad_norm': 14.616869926452637, 'learning_rate': 8.742553740855507e-06, 'rewards/chosen': 0.5830623507499695, 'rewards/rejected': -0.6704124212265015, 'rewards/accuracies': 1.0, 'rewards/margins': 1.2534748315811157, 'logps/chosen': -140.139404296875, 'logps/rejected': -168.72897338867188, 'logits/chosen': -2.850253105163574, 'logits/rejected': -2.8371741771698, 'epoch': 1.24}
+
+ 40%|████      | 6/15 [01:26<02:12, 14.77s/it]
+ 47%|████▋     | 7/15 [01:41<01:59, 14.89s/it]
+                                              
+{'loss': 0.2284, 'grad_norm': 11.799285888671875, 'learning_rate': 7.84032373365578e-06, 'rewards/chosen': 0.6812589764595032, 'rewards/rejected': -0.7486568689346313, 'rewards/accuracies': 1.0, 'rewards/margins': 1.4299159049987793, 'logps/chosen': -132.00180053710938, 'logps/rejected': -164.70010375976562, 'logits/chosen': -2.909372568130493, 'logits/rejected': -2.837923049926758, 'epoch': 1.47}
+
+ 47%|████▋     | 7/15 [01:41<01:59, 14.89s/it]
+ 53%|█████▎    | 8/15 [01:56<01:45, 15.05s/it]
+                                              
+{'loss': 0.1477, 'grad_norm': 8.921092987060547, 'learning_rate': 6.773024435212678e-06, 'rewards/chosen': 0.8209684491157532, 'rewards/rejected': -1.0939477682113647, 'rewards/accuracies': 1.0, 'rewards/margins': 1.9149162769317627, 'logps/chosen': -138.71841430664062, 'logps/rejected': -164.29141235351562, 'logits/chosen': -2.8977088928222656, 'logits/rejected': -2.810880184173584, 'epoch': 1.71}
+
+ 53%|█████▎    | 8/15 [01:56<01:45, 15.05s/it]
+ 60%|██████    | 9/15 [02:12<01:31, 15.19s/it]
+                                              
+{'loss': 0.102, 'grad_norm': 6.45368766784668, 'learning_rate': 5.6026834012766155e-06, 'rewards/chosen': 0.9155325293540955, 'rewards/rejected': -1.4309132099151611, 'rewards/accuracies': 1.0, 'rewards/margins': 2.3464455604553223, 'logps/chosen': -143.42015075683594, 'logps/rejected': -178.23245239257812, 'logits/chosen': -2.8417599201202393, 'logits/rejected': -2.8259549140930176, 'epoch': 1.94}
+
+ 60%|██████    | 9/15 [02:12<01:31, 15.19s/it]
+ 67%|██████▋   | 10/15 [02:16<00:58, 11.67s/it]
+                                               
+{'loss': 0.0962, 'grad_norm': 11.501265525817871, 'learning_rate': 4.397316598723385e-06, 'rewards/chosen': 0.9720062017440796, 'rewards/rejected': -1.345015048980713, 'rewards/accuracies': 1.0, 'rewards/margins': 2.317021369934082, 'logps/chosen': -119.95166015625, 'logps/rejected': -173.53457641601562, 'logits/chosen': -2.9006762504577637, 'logits/rejected': -2.882822275161743, 'epoch': 2.0}
+
+ 67%|██████▋   | 10/15 [02:16<00:58, 11.67s/it]
+
+  0%|          | 0/5 [00:00<?, ?it/s][A
+
+ 40%|████      | 2/5 [00:00<00:00,  3.21it/s][A
+
+ 60%|██████    | 3/5 [00:01<00:00,  2.19it/s][A
+
+ 80%|████████  | 4/5 [00:01<00:00,  1.99it/s][A
+
+100%|██████████| 5/5 [00:02<00:00,  1.91it/s][A
+                                               
+
+                                             
+[A{'eval_loss': 0.7527743577957153, 'eval_model_preparation_time': 0.008, 'eval_runtime': 3.0315, 'eval_samples_per_second': 1.649, 'eval_steps_per_second': 1.649, 'eval_rewards/chosen': -0.25664612650871277, 'eval_rewards/rejected': -0.14429931342601776, 'eval_rewards/accuracies': 0.0, 'eval_rewards/margins': -0.11234681308269501, 'eval_logps/chosen': -143.3816680908203, 'eval_logps/rejected': -154.43679809570312, 'eval_logits/chosen': -2.82460355758667, 'eval_logits/rejected': -2.840670347213745, 'epoch': 2.0}
+
+ 67%|██████▋   | 10/15 [02:19<00:58, 11.67s/it]
+
+100%|██████████| 5/5 [00:02<00:00,  1.91it/s][A
+
+                                             [AUsing the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+
+ 73%|███████▎  | 11/15 [02:37<00:58, 14.71s/it]
+                                               
+{'loss': 0.091, 'grad_norm': 5.362973213195801, 'learning_rate': 3.226975564787322e-06, 'rewards/chosen': 0.9448665380477905, 'rewards/rejected': -1.5069633722305298, 'rewards/accuracies': 1.0, 'rewards/margins': 2.4518299102783203, 'logps/chosen': -126.43836212158203, 'logps/rejected': -159.45335388183594, 'logits/chosen': -2.913125991821289, 'logits/rejected': -2.843200445175171, 'epoch': 2.24}
+
+ 73%|███████▎  | 11/15 [02:37<00:58, 14.71s/it]
+ 80%|████████  | 12/15 [02:53<00:44, 14.99s/it]
+                                               
+{'loss': 0.0765, 'grad_norm': 4.512333393096924, 'learning_rate': 2.159676266344222e-06, 'rewards/chosen': 1.2055935859680176, 'rewards/rejected': -1.393963098526001, 'rewards/accuracies': 1.0, 'rewards/margins': 2.5995564460754395, 'logps/chosen': -150.10403442382812, 'logps/rejected': -163.53192138671875, 'logits/chosen': -2.8584914207458496, 'logits/rejected': -2.8166139125823975, 'epoch': 2.47}
+
+ 80%|████████  | 12/15 [02:53<00:44, 14.99s/it]
+ 87%|████████▋ | 13/15 [03:08<00:30, 15.07s/it]
+                                               
+{'loss': 0.0548, 'grad_norm': 3.4409120082855225, 'learning_rate': 1.257446259144494e-06, 'rewards/chosen': 1.4682947397232056, 'rewards/rejected': -1.5307013988494873, 'rewards/accuracies': 1.0, 'rewards/margins': 2.9989962577819824, 'logps/chosen': -142.85916137695312, 'logps/rejected': -164.34689331054688, 'logits/chosen': -2.8629579544067383, 'logits/rejected': -2.8435139656066895, 'epoch': 2.71}
+
+ 87%|████████▋ | 13/15 [03:08<00:30, 15.07s/it]
+ 93%|█████████▎| 14/15 [03:23<00:15, 15.14s/it]
+                                               
+{'loss': 0.0533, 'grad_norm': 3.4586095809936523, 'learning_rate': 5.727198717339511e-07, 'rewards/chosen': 0.9687103033065796, 'rewards/rejected': -2.019139051437378, 'rewards/accuracies': 1.0, 'rewards/margins': 2.987849712371826, 'logps/chosen': -117.75140380859375, 'logps/rejected': -198.0854949951172, 'logits/chosen': -2.8605451583862305, 'logits/rejected': -2.8121566772460938, 'epoch': 2.94}
+
+ 93%|█████████▎| 14/15 [03:23<00:15, 15.14s/it]
+100%|██████████| 15/15 [03:28<00:00, 11.79s/it]
+                                               
+{'loss': 0.0511, 'grad_norm': 6.4552903175354, 'learning_rate': 1.4529091286973994e-07, 'rewards/chosen': 1.2155098915100098, 'rewards/rejected': -1.8158050775527954, 'rewards/accuracies': 1.0, 'rewards/margins': 3.0313148498535156, 'logps/chosen': -155.50856018066406, 'logps/rejected': -188.16632080078125, 'logits/chosen': -2.8727102279663086, 'logits/rejected': -2.8295068740844727, 'epoch': 3.0}
+
+100%|██████████| 15/15 [03:28<00:00, 11.79s/it]
+
+  0%|          | 0/5 [00:00<?, ?it/s][A
+
+ 40%|████      | 2/5 [00:00<00:00,  3.17it/s][A
+
+ 60%|██████    | 3/5 [00:01<00:00,  2.18it/s][A
+
+ 80%|████████  | 4/5 [00:01<00:00,  1.99it/s][A
+
+100%|██████████| 5/5 [00:02<00:00,  1.91it/s][A
+                                               
+
+                                             
+[A{'eval_loss': 0.7662814855575562, 'eval_model_preparation_time': 0.008, 'eval_runtime': 3.0322, 'eval_samples_per_second': 1.649, 'eval_steps_per_second': 1.649, 'eval_rewards/chosen': -0.3124426305294037, 'eval_rewards/rejected': -0.17506225407123566, 'eval_rewards/accuracies': 0.0, 'eval_rewards/margins': -0.13738036155700684, 'eval_logps/chosen': -143.66064453125, 'eval_logps/rejected': -154.5906219482422, 'eval_logits/chosen': -2.8235721588134766, 'eval_logits/rejected': -2.839615821838379, 'epoch': 3.0}
+
+100%|██████████| 15/15 [03:31<00:00, 11.79s/it]
+
+100%|██████████| 5/5 [00:02<00:00,  1.91it/s][A
+
+                                             [AUsing the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+
+                                               
+{'train_runtime': 215.2951, 'train_samples_per_second': 0.474, 'train_steps_per_second': 0.07, 'train_loss': 0.31027451157569885, 'epoch': 3.0}
+
+100%|██████████| 15/15 [03:35<00:00, 11.79s/it]
+100%|██████████| 15/15 [03:35<00:00, 14.35s/it]
+
+  0%|          | 0/5 [00:00<?, ?it/s]
+ 40%|████      | 2/5 [00:00<00:00,  3.52it/s]
+ 60%|██████    | 3/5 [00:01<00:00,  2.30it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.06it/s]
+100%|██████████| 5/5 [00:02<00:00,  1.98it/s]
+100%|██████████| 5/5 [00:02<00:00,  2.14it/s]
+DPO сохранён: /content/drive/MyDrive/houseplants_rk2_runs/0938a6edffe1/trials/beta020_lr1e5/adapter

@@ -1,3 +1,4 @@
 artifacts/adapter/*.safetensors filter=lfs diff=lfs merge=lfs -text
+results/rk2/run/adapter/*.safetensors filter=lfs diff=lfs merge=lfs -text
 *.pdf binary
 *.docx binary

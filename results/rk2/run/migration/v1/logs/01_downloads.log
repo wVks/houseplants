@@ -1,0 +1,50 @@
+
+2026-12-07T12:25:36.933759+00:00 ['/usr/bin/python3', '-m', 'rk2.pipeline', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/370352876e1a', '--prefetch']
+Подготовка модели: Qwen/Qwen2.5-3B-Instruct aa8e72537993ba99e69dfaafa59ed015b17504d1
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:01,  4.02it/s]
+Fetching 9 files:  22%|██▏       | 2/9 [00:00<00:01,  4.04it/s]
+Fetching 9 files:  33%|███▎      | 3/9 [00:00<00:01,  3.88it/s]
+Fetching 9 files:  44%|████▍     | 4/9 [00:42<01:23, 16.79s/it]
+Fetching 9 files:  56%|█████▌    | 5/9 [01:03<01:12, 18.23s/it]
+Fetching 9 files:  67%|██████▋   | 6/9 [01:03<00:36, 12.11s/it]
+Fetching 9 files:  78%|███████▊  | 7/9 [01:04<00:16,  8.25s/it]
+Fetching 9 files:  89%|████████▉ | 8/9 [01:04<00:05,  5.70s/it]
+Fetching 9 files: 100%|██████████| 9/9 [01:04<00:00,  4.00s/it]
+Fetching 9 files: 100%|██████████| 9/9 [01:04<00:00,  7.19s/it]
+Подготовка модели: Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]
+Fetching 11 files:   9%|▉         | 1/11 [00:00<00:02,  4.08it/s]
+Fetching 11 files:  18%|█▊        | 2/11 [00:00<00:02,  4.07it/s]
+Fetching 11 files:  27%|██▋       | 3/11 [00:00<00:02,  4.00it/s]
+Fetching 11 files:  36%|███▋      | 4/11 [00:53<02:27, 21.09s/it]
+Fetching 11 files:  45%|████▌     | 5/11 [01:50<03:24, 34.02s/it]
+Fetching 11 files:  55%|█████▍    | 6/11 [02:41<03:19, 39.80s/it]
+Fetching 11 files:  64%|██████▎   | 7/11 [03:28<02:47, 41.94s/it]
+Fetching 11 files:  73%|███████▎  | 8/11 [03:28<01:25, 28.66s/it]
+Fetching 11 files:  82%|████████▏ | 9/11 [03:28<00:39, 19.79s/it]
+Fetching 11 files:  91%|█████████ | 10/11 [03:28<00:13, 13.76s/it]
+Fetching 11 files: 100%|██████████| 11/11 [03:29<00:00,  9.63s/it]
+Fetching 11 files: 100%|██████████| 11/11 [03:29<00:00, 19.01s/it]
+
+2026-12-07T15:09:16.352770+00:00 ['/usr/bin/python3', '-m', 'rk2.pipeline', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/370352876e1a', '--prefetch']
+Подготовка модели: Qwen/Qwen2.5-3B-Instruct aa8e72537993ba99e69dfaafa59ed015b17504d1
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 6748.08it/s]
+Подготовка модели: Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]
+Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 6358.51it/s]
+
+2026-12-07T15:22:17.917528+00:00 ['/usr/bin/python3', '-m', 'rk2.pipeline', '--run-dir', '/content/drive/MyDrive/houseplants_rk2_runs/370352876e1a', '--prefetch']
+Подготовка модели: Qwen/Qwen2.5-3B-Instruct aa8e72537993ba99e69dfaafa59ed015b17504d1
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 65196.44it/s]
+Подготовка модели: Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]
+Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 4981.36it/s]

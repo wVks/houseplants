@@ -1,0 +1,24 @@
+{
+  "criterion": "validation accuracy, then margin / beta, then lower learning rate",
+  "test_used": false,
+  "trials": [
+    {
+      "name": "beta010_lr5e6",
+      "beta": 0.1,
+      "learning_rate": 5e-06,
+      "validation_accuracy": 0.6000000238418579,
+      "validation_margin_unscaled": -0.08932800963521004,
+      "validation_loss": 0.6976636648178101
+    },
+    {
+      "name": "beta020_lr1e5",
+      "beta": 0.2,
+      "learning_rate": 1e-05,
+      "validation_accuracy": 0.4000000059604645,
+      "validation_margin_unscaled": -0.2639358676970005,
+      "validation_loss": 0.7206060290336609
+    }
+  ],
+  "selected": "beta010_lr5e6",
+  "adapter_sha256": "cea9341d4cc51278595530d9ed26207bdcbc48d0ae563ebcb78b3b694ac2c4ae"
+}
